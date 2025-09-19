@@ -12,36 +12,47 @@
 </head>
 
  <body>
-    <nav  class="navbar navbar-expand-lg bg-body-tertiary m-0">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#"><img  src="./assets/rohithsymbol.png" width="50px"style= "border-radius: 50%;"></a>
-            <button style="background-color: white;" class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span  class="navbar-toggler-icon"></span>
-            </button>
-            <div  class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a style="color:white;" class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a style="color:white;" class="nav-link active" href="#secondpage">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a style="color:white;" class="nav-link active" href="#skills">skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a style="color:white;" class="nav-link active" href="#recent-projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a style="color:white;" class="nav-link active" href="#footer">contact</a>
-                    </li>
-                </ul>
-
-            </div>
-        </div>
-    </nav>
+   <nav class="navbar navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <!-- <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Dark offcanvas</h5> -->
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
     <main id="mainpage">
         <section class="section1">
             <h3>Hello everyone </h3>
@@ -49,7 +60,7 @@
             <h2>full-stack web developer</h2>
             <p>This is My Official Portfolio Profile And You Can See My Bio And All my Works Here.</p>
             <div class="btnlgm" style="gap:10px">
-                <a href="./file assets/Rohith resume .pdf" download="Rohith-Resume.pdf"><button class="btn btn-primary">Download CV</button></a>
+                <a href="./file assets/Resume (2).pdf" download="Rohith-Resume.pdf"><button class="btn btn-primary">Download CV</button></a>
                 <a href="https://www.linkedin.com/in/rohithpalani/"><img src="./assets/linkedin.png" width="25px"
                         class="linkedin"></a>
                 <a href="https://github.com/Rohith198-cmd"><img src="./assets/github.png" width="25px"
@@ -57,8 +68,6 @@
                 <a href="mailto:rohite1967@gmail.com"><img src="./assets/gmail.png" width="25px" class="gmail"></a>
                 <a href="http://wa.me/+6382125454"><img src="./assets/whatsapp.png" width="25px" class="whatsapp"></a>
             </div>
-            <a href="#mainpage">
-                <img src="./assets/up-arrow1.png" width="20px" class="uparrow"></a>
         </section>
         <div class="home-img">
             <div class="img-box">
@@ -71,6 +80,7 @@
     <div id="secondpage">
         <div class="about-me">
             <h1><span class="about">about</span> me</h1>
+            <a class="uparrow" href=""><img src="./assets/up-arrow.png" width="30px"></a>
             <p>
                 I am Rohith, and I hold a Bachelor's degree in Computer Applications (BCA). Master's degree in Computer
                 Applications (MCA)

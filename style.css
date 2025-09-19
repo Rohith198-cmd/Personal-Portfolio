@@ -7,15 +7,19 @@
 html{
     scroll-behavior: smooth ;
 }
-body{
-    background-color:rgb(31, 30, 30);
+body {
+  font-family: 'Open Sans', sans-serif;
+   background: linear-gradient(135deg, #232526, #414345);
+  color: white;
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
 }
 nav{
     color: white;
     display: flex;
     justify-content:space-around;
     align-items: center;
-    margin-top: 10px;
     flex-wrap: wrap;
     padding: 10px 60px;
     gap:10px;
@@ -35,7 +39,7 @@ nav ul a{
     font-size: large;
 } 
 main{
-    margin-top: 40px;
+    margin-top: 77px;
     height: 100%;
     display: flex;
     position: relative;
@@ -46,11 +50,9 @@ main{
 }
 .uparrow{
     position: fixed;
+    top: 600px;
     right:5px;
-    bottom: 20px;
-    background-color:rgb(20, 161, 204);
-    border-radius: 50%;
-    
+    bottom: 20px;    
 }
 main .section1{
     line-height: 20px;
@@ -130,6 +132,7 @@ main .section1 button{
     justify-content: center;
     align-items: center;
     overflow: hidden;
+    border: solid 1px;
 }
 .home-img .img-box::before,
 .home-img .img-box::after{
@@ -182,7 +185,7 @@ main .section1 button{
     text-transform:capitalize;
     font-size:27px;
     padding: 0px 2px;
-    width: 150px;
+    width: 155px;
     margin: auto;
     margin-top: 30px;
     text-transform: uppercase;
